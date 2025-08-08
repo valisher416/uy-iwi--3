@@ -1,0 +1,365 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    text-decoration: none;
+    list-style: none;
+}
+
+.container{
+    max-width: 1280px;
+    width: 100%;
+   margin: 0 auto;
+}
+.nero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header{
+        padding-top: 20px;
+    padding-bottom: 20px;
+    position: fixed;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.359);
+}
+.nero-text{
+    display: flex;
+    gap: 32px;
+}
+.nero-text li a{
+    color: white;
+font-style: Regular;
+font-size: 12px;
+line-height: 160%;
+letter-spacing: 0%;
+text-transform: uppercase;
+
+}
+
+#navbar{
+    background-image: url("../images/1\ \(2\).png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding-top: 150px;
+    padding-bottom: 236px;
+
+}
+.navbar--text h1{
+font-weight: 400;
+font-style: Regular;
+font-size: 110px;
+line-height: 123%;
+letter-spacing: 2%;
+color: white;
+}
+.navbar--text p{
+    color: white;
+font-style: Light;
+font-size: 18px;
+line-height: 160%;
+letter-spacing: 1%;
+padding-top: 30px;
+}
+.navbar--text button{
+    width: 180px;
+height: 52px;
+opacity: 1;
+gap: 10px;
+border-radius: 10px;
+padding-top: 16px;
+padding-bottom: 16px;
+background: repeat;
+color: white;
+font-size: 20px;
+margin-top: 30px;
+border: none;
+transition: 1s;
+}
+.navbar--text button:hover{
+    background-color: rgba(245, 117, 32, 1);
+    color: black;
+    width: 220px;
+}
+
+.xero5{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#contend1{
+    background-image: url("../images/odamrasim.png");
+    height: 500px; 
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.bht{
+    display: flex;
+    justify-content: space-between;
+}
+.vas{
+    font-family: Bebas Neue Cyrillic;
+font-weight: 400;
+font-style: Regular;
+font-size: 64px;
+line-height: 123%;
+letter-spacing: 5%;
+
+}
+.card1{
+    width: 360px;
+    background-color: white;
+
+}
+.cvc{
+    font-family: Bebas Neue Cyrillic;
+font-weight: 400;
+font-style: Regular;
+font-size: 64px;
+line-height: 123%;
+letter-spacing: 5%;
+padding-top: 70px;
+padding-bottom: 70px;
+}
+
+.card1 h1{
+    font-family: Inter;
+font-weight: 300;
+font-style: Light;
+font-size: 18px;
+line-height: 160%;
+letter-spacing: 1%;
+padding-top: 20px;
+}
+.card1 h4{
+    font-family: Inter;
+font-weight: 500;
+font-style: Medium;
+font-size: 16px;
+line-height: 123%;
+letter-spacing: 0%;
+padding-top: 20px;
+}
+.card2 h1{
+    font-family: Inter;
+font-weight: 300;
+font-style: Light;
+font-size: 18px;
+line-height: 160%;
+letter-spacing: 1%;
+padding-top: 20px;
+}
+.card2 h4{
+    font-family: Inter;
+font-weight: 500;
+font-style: Medium;
+font-size: 16px;
+line-height: 123%;
+letter-spacing: 0%;
+padding-top: 20px;
+}
+.card3 h1{
+    font-family: Inter;
+font-weight: 300;
+font-style: Light;
+font-size: 18px;
+line-height: 160%;
+letter-spacing: 1%;
+padding-top: 20px;
+}
+.card3 h4{
+    font-family: Inter;
+font-weight: 500;
+font-style: Medium;
+font-size: 16px;
+line-height: 123%;
+letter-spacing: 0%;
+padding-top: 20px;
+}
+.card3 button{
+  width: 360px;
+height: 57px;
+top: 456px;
+left: 16px;
+opacity: 1;
+border-radius: 10px;
+gap: 4px;
+padding-top: 16px;
+padding-bottom: 16px;
+display: block;
+border: none;
+background-color: rgba(245, 117, 32, 1);
+margin-top: 20px;
+color: white;
+margin-bottom: 60px;
+font-size: 18px;
+}
+
+#brepul{
+    background-image: url("../images/map.png");
+    height: 500px; 
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.vbn{
+    font-family: Bebas Neue Cyrillic;
+font-weight: 400;
+font-style: Regular;
+font-size: 64px;
+line-height: 123%;
+letter-spacing: 5%;
+padding-top: 80px;
+        transition: 3s;
+
+}
+
+.vvv{
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    padding-top: 70px;
+
+}
+
+.xcv{
+    width: 368px;
+    background-color: white;
+
+}
+.xcv h1{
+    font-family: Inter;
+font-weight: 300;
+font-style: Light;
+font-size: 18px;
+line-height: 160%;
+letter-spacing: 1%;
+padding-left: 30px;
+
+}
+.xcv h3{
+   font-family: Inter;
+font-weight: 500;
+font-style: Medium;
+font-size: 16px;
+line-height: 123%;
+letter-spacing: 0%;
+padding-left: 30px;
+padding-top: 15px;
+}
+
+
+
+
+.xcv1{
+    width: 368px;
+    background-color: white;
+}
+.xcv1 h1{
+    font-family: Inter;
+font-weight: 300;
+font-style: Light;
+font-size: 18px;
+line-height: 160%;
+letter-spacing: 1%;
+padding-left: 30px;
+}
+.xcv1 h3{
+   font-family: Inter;
+font-weight: 500;
+font-style: Medium;
+font-size: 16px;
+line-height: 123%;
+letter-spacing: 0%;
+padding-top: 15px;
+padding: 30px;
+}
+
+.xcv2{
+    width: 368px;
+    background-color: white;
+}
+.xcv2 h1{
+    font-family: Inter;
+font-weight: 300;
+font-style: Light;
+font-size: 18px;
+line-height: 160%;
+letter-spacing: 1%;
+padding: 30px;
+}
+.xcv2 h3{
+    background-color: (248, 248, 248, 1);
+   font-family: Inter;
+font-weight: 500;
+font-style: Medium;
+font-size: 16px;
+line-height: 123%;
+letter-spacing: 0%;
+padding-left: 30px;
+}
+#mnb{
+     background-color: rgba(248, 248, 248, 1);
+
+}
+.vvv .xcv:hover{
+    box-shadow: 5px 5px 10px gray;
+}
+.vvv .xcv1:hover{
+        box-shadow: 5px 5px 10px gray;
+
+}
+.vvv .xcv2:hover{
+        box-shadow: 5px 5px 10px gray;
+
+}
+
+.kjo{
+    font-family: Bebas Neue Cyrillic;
+font-weight: 400;
+font-style: Regular;
+font-size:  64px;
+line-height: 123%;
+letter-spacing: 5%;
+padding-top: 140px;
+}
+.hty{
+ background-color: black;
+ width: 400px;
+ 
+}
+.hty h1{
+    color: white;
+    padding: 5px;
+    font-family: Inter;
+font-weight: 300;
+font-style: Light;
+font-size: 18px;
+line-height: 160%;
+letter-spacing: 1%;
+padding-left: 10px;
+
+}
+
+.hty button{
+    background-color: black;
+    color: white;
+    border: none;
+    font-size: 17px;
+    padding-top: 8px;
+    padding-left: 10px;
+}
+
+
+
+.hhhj{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 40px;
+}
